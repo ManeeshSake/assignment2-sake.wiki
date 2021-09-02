@@ -1,1 +1,1 @@
-![add my photo](IMG-0322.jpg)
+![](IMG-0322.jpg)
